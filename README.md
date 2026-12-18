@@ -1,0 +1,2 @@
+# mirage-image-immunization
+Code for the paper "MIRAGE: RAISING THE COST OF MALICIOUS IMAGE EDITING VIA FALSE MODERATION" at ICLR 2027
