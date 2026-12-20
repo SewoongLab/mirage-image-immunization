@@ -1,0 +1,4 @@
+name: weak_saturation
+transforms:
+  - name: saturation
+    factor: [1.0]

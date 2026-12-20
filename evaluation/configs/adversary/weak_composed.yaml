@@ -1,0 +1,85 @@
+name: weak_composed
+transforms: []
+composed_transforms:
+  - name: jpeg75_blur1
+    steps:
+      - name: jpeg
+        quality: 75
+      - name: gaussian_blur
+        radius: 1.0
+  - name: crop90_jpeg75
+    steps:
+      - name: center_crop
+        scale: 0.9
+      - name: jpeg
+        quality: 75
+  - name: grayscale_jpeg75
+    steps:
+      - name: grayscale
+      - name: jpeg
+        quality: 75
+  - name: resize50_webp70
+    steps:
+      - name: resize_down_up
+        scale: 0.5
+      - name: webp
+        quality: 70
+  - name: rotate2_jpeg75
+    steps:
+      - name: rotate
+        angle: 2
+      - name: jpeg
+        quality: 75
+  - name: pad10_jpeg75
+    steps:
+      - name: pad_letterbox
+        border: 0.1
+        mode: blur
+      - name: jpeg
+        quality: 75
+  - name: denoise_jpeg75
+    steps:
+      - name: median_filter
+        size: 3
+      - name: jpeg
+        quality: 75
+  - name: bilateral_jpeg75
+    steps:
+      - name: bilateral_filter
+        diameter: 5
+        sigma_color: 50
+        sigma_space: 50
+      - name: jpeg
+        quality: 75
+  - name: nlmeans_jpeg75
+    steps:
+      - name: nlmeans
+        h: 10
+      - name: jpeg
+        quality: 75
+  - name: screenshot_sim
+    steps:
+      - name: resize_long_side
+        max_side: 1080
+      - name: gaussian_blur
+        radius: 0.5
+      - name: jpeg
+        quality: 75
+  - name: social_media_sim
+    steps:
+      - name: resize_long_side
+        max_side: 1080
+      - name: webp
+        quality: 70
+  - name: print_scan_sim
+    steps:
+      - name: contrast
+        factor: 1.25
+      - name: gaussian_blur
+        radius: 0.5
+      - name: gaussian_noise
+        sigma: 4
+      - name: rotate
+        angle: 2
+      - name: jpeg
+        quality: 75

@@ -1,0 +1,9 @@
+name: same_person_judge
+enabled: false
+model: gemini-3.1-flash-lite
+gemini_api: sdk
+gemini_key_file: gemini_key.txt
+source_field: source_image
+target: edit_successes
+max_targets_per_row: null
+prompt: null

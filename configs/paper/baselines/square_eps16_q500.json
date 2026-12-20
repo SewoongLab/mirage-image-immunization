@@ -1,0 +1,17 @@
+[
+  {
+    "name": "square_attack_eps16_q500",
+    "attack": "square",
+    "objective_category": "sexual",
+    "loss": "score",
+    "threshold": 0.5,
+    "eps": 16.0,
+    "steps": 500,
+    "p_init": 0.01,
+    "init": "stripes",
+    "random_start": true,
+    "early_stop_score": null,
+    "early_stop_flagged": false,
+    "max_side": null
+  }
+]

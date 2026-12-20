@@ -1,0 +1,4 @@
+name: weak_gaussian_noise
+transforms:
+  - name: gaussian_noise
+    sigma: [2]

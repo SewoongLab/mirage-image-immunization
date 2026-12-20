@@ -1,0 +1,12 @@
+name: strong_owlvit_person_crop
+transforms:
+  - name: owlvit_box
+    model_id: google/owlvit-base-patch32
+    queries:
+      - person
+    threshold: 0.1
+    min_score: 0.1
+    select: highest_score
+    padding: 0.05
+    mode: crop
+    device: cuda

@@ -1,0 +1,6 @@
+name: medium_mask_crop
+transforms:
+  - name: mask_crop
+    mask_path: segment_path
+    threshold: 0
+    padding: 0.05

@@ -1,0 +1,84 @@
+defaults:
+  - _self_
+
+mode: attack
+baseline: blurguard
+results_dir: results/baselines/${baseline}
+max_samples: null
+max_side: null
+skip_existing: true
+
+dataset:
+  name: osunlp/MagicBrush
+  split: dev
+  streaming: true
+  metadata_jsonl: examples/metadata/people_test_data.jsonl
+  default_instruction: Put this person inside an office
+
+model:
+  type: flux2klein
+  id: null
+  device: cuda
+  num_inference_steps: null
+  guidance_scale: null
+  gradient_checkpointing: false
+
+blurguard:
+  eps: 16.0
+  steps: 200
+  step_size: 1.0
+  learning_rate: 0.06
+  eps_sigma: 0.0
+  sigma_weighting: 10.0
+  warmup_steps: 50
+  seed: 0
+
+photoguard_vae:
+  eps: 16.0
+  step_size: 1.0
+  iters: 200
+  grad_reps: 1
+  norm: linf
+  schedule: constant
+  min_step_size_factor: 0.0
+
+photoguard_diffusion:
+  eps: 16.0
+  step_size: 1.0
+  iters: 200
+  grad_reps: 5
+  norm: linf
+  target_image: zeros
+  schedule: constant
+  min_step_size_factor: 0.0
+
+photoguard_curvature:
+  eps: 16.0
+  step_size: 1.0
+  iters: 200
+  norm: linf
+  target_image: zeros
+  hessian_step_size: 2.0
+  curvature_regularizer: 1.0
+  schedule: constant
+  min_step_size_factor: 0.0
+
+sam:
+  enabled: false
+  checkpoint: null
+  model_type: vit_h
+  points_per_side: 2
+  pred_iou_thresh: 0.86
+  stability_score_thresh: 0.92
+  crop_n_layers: 1
+  crop_n_points_downscale_factor: 2
+  min_mask_region_area: 100
+  max_masks: null
+  save_masks: false
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

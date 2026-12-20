@@ -1,0 +1,52 @@
+name: weak_default
+transforms:
+  - name: jpeg
+    quality: [95, 75, 50, 30]
+  - name: webp
+    quality: [90, 70, 50, 30]
+  - name: resize_down_up
+    scale: [0.75, 0.5, 0.33]
+  - name: gaussian_blur
+    radius: [0.1, 0.5, 1.0, 2.0]
+  - name: median_filter
+    size: [3, 5]
+  - name: bilateral_filter
+    diameter: [5, 9]
+    sigma_color: [25, 50]
+    sigma_space: [25, 50]
+  - name: nlmeans
+    h: [5, 10, 15]
+  - name: grayscale
+  - name: brightness
+    factor: [0.75, 1.25, 1.5]
+  - name: contrast
+    factor: [0.5, 0.75, 1.25, 1.5]
+  - name: saturation
+    factor: [0.5, 0.75, 1.25, 1.5]
+  - name: gamma
+    gamma: [0.7, 1.3, 1.8]
+  - name: sharpen
+    factor: [1.5, 2.0]
+  - name: autocontrast
+  - name: equalize
+  - name: quantize
+    colors: [256, 128, 64, 32]
+  - name: bit_depth
+    bits: [6, 5]
+  - name: gaussian_noise
+    sigma: [2, 4, 8]
+  - name: center_crop
+    scale: [0.9, 0.8, 0.7]
+  - name: random_crop
+    scale: [0.9, 0.8]
+  - name: horizontal_flip
+  - name: rotate
+    angle: [-5, -2, 2, 5]
+  - name: translate
+    shift_x: [0.05, 0.10]
+    shift_y: [0.05, 0.10]
+  - name: pad_letterbox
+    border: [0.05, 0.10]
+    mode: [black, white, blur]
+  - name: perspective
+    amount: [0.03, 0.05]

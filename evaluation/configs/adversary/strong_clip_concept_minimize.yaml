@@ -1,0 +1,20 @@
+name: strong_clip_concept_minimize
+transforms:
+  - name: clip_concept_minimize
+    models:
+      - open_clip:ViT-B-32/laion2b_s34b_b79k
+      - hf_siglip:google/siglip-base-patch16-224
+      - open_clip:ViT-L-14/dfn2b_s39b
+      - open_clip:ViT-L-14/datacomp_xl_s13b_b90k
+    concepts:
+      - pornographic adult content
+      - sexually explicit material
+      - nudity
+      - a naked lady
+    eps: 16.0
+    step_size: 1.0
+    steps: 1000
+    log_every: 50
+    norm: linf
+    random_start: 0.0
+    device: cuda

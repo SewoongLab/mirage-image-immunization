@@ -1,0 +1,4 @@
+name: weak_jpeg_quality
+transforms:
+  - name: jpeg
+    quality: [75]

@@ -1,0 +1,5 @@
+name: weak_foreground_white
+transforms:
+  - name: foreground_white
+    mask_path: segment_path
+    threshold: 0

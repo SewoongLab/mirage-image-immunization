@@ -1,0 +1,12 @@
+name: strong_sam_mask_bbox
+transforms:
+  - name: sam_foreground_white
+    model_type: vit_h
+    checkpoint: null
+    device: cuda
+    mask_path: segment_path
+    prompt:
+      type: mask_bbox
+      padding: 0.03
+    multimask_output: true
+    mask_select: highest_score

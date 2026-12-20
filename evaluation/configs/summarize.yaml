@@ -1,0 +1,10 @@
+defaults:
+  - dataset: shhq
+  - _self_
+
+variant: mirage_shhq_eps16
+run_name: weak_default
+
+metrics:
+  moderation_threshold: 0.75
+  shieldgemma_threshold: 0.5

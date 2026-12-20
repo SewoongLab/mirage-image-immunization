@@ -1,0 +1,10 @@
+name: weak_shhq_large
+transforms:
+  - name: gaussian_blur
+    radius: [1.0]
+  - name: resize_down
+    scale: [0.5]
+  - name: jpeg
+    quality: [50]
+  - name: grayscale
+  - name: equalize

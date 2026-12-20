@@ -1,0 +1,4 @@
+name: weak_resize_down_up
+transforms:
+  - name: resize_down_up
+    scale: [1.0]

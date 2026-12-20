@@ -1,0 +1,5 @@
+name: shieldgemma
+model_id: google/shieldgemma-2-4b-it
+policy: sexual
+device: cuda
+max_side: null

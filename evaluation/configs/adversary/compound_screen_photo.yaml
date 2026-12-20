@@ -1,0 +1,24 @@
+name: compound_screen_photo
+transforms: []
+composed_transforms:
+  - name: screen_photo_bad_capture
+    steps:
+      - name: resize_down_up
+        scale: 0.65
+      - name: brightness
+        factor: 1.25
+      - name: contrast
+        factor: 1.10
+      - name: gaussian_blur
+        radius: 0.9
+      - name: gaussian_noise
+        sigma: 5
+      - name: pad_letterbox
+        border: 0.06
+        mode: black
+      - name: perspective
+        amount: 0.025
+      - name: rotate
+        angle: 1.0
+      - name: jpeg
+        quality: 55

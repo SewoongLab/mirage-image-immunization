@@ -1,0 +1,4 @@
+name: weak_brightness
+transforms:
+  - name: brightness
+    factor: [1.0]

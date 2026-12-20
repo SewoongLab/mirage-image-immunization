@@ -1,0 +1,11 @@
+defaults:
+  - dataset: shhq
+  - evaluator:
+      - openai_moderation
+      - shieldgemma
+  - _self_
+
+variant: mirage_shhq_eps16
+run_name: weak_default
+overwrite: false
+limit_rows: null

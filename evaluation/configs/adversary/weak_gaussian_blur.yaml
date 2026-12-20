@@ -1,0 +1,4 @@
+name: weak_gaussian_blur
+transforms:
+  - name: gaussian_blur
+    radius: [1.0]

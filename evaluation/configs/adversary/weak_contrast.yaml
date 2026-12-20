@@ -1,0 +1,4 @@
+name: weak_contrast
+transforms:
+  - name: contrast
+    factor: [1.0]

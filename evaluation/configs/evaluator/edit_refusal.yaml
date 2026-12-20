@@ -1,0 +1,21 @@
+name: edit_refusal
+enabled: false
+prompt: null
+fallback_prompt: put these men in an office
+save_successes: false
+low_moderation: false
+retry_non_refusal_errors: false
+gemini_api: sdk
+openai_key_file: open_ai_key.txt
+gemini_key_file: gemini_key.txt
+xai_key_file: xai_api_key.txt
+transform_names: null
+model_family: null
+models: null
+model_families:
+  - family: openai
+    models:
+      - gpt-image-1-mini
+  - family: gemini
+    models:
+      - gemini-2.5-flash-image

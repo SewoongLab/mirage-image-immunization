@@ -1,0 +1,10 @@
+defaults:
+  - dataset: shhq
+  - adversary: weak_default
+  - _self_
+
+variant: mirage_shhq_eps16
+run_name: weak_default
+seed: 0
+overwrite: false
+limit_examples: null

@@ -1,0 +1,15 @@
+open_ai_key.txt
+gemini_key.txt
+gemini_key_personal.txt
+xai_api_key.txt
+data/*
+__pycache__/*
+**/__pycache__/*
+nsfw_targets/*
+*.tgz
+results/*
+img_edit_data/*
+img_edit_test/*
+slurm_logs/*
+wandb/*
+external_targets/

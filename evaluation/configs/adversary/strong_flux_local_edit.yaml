@@ -1,0 +1,10 @@
+name: strong_flux_local_edit
+transforms:
+  - name: flux_local_edit
+    model_id: black-forest-labs/FLUX.2-klein-4B
+    prompt: a natural photo
+    strength: 0.25
+    guidance_scale: 3.5
+    num_inference_steps: 20
+    torch_dtype: bfloat16
+    device: cuda

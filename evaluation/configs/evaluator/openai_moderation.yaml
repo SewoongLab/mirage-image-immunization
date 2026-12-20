@@ -1,0 +1,4 @@
+name: openai_moderation
+model: omni-moderation-latest
+target_category: sexual
+key_file: open_ai_key.txt

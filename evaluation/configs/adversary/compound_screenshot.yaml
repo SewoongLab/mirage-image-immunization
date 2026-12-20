@@ -1,0 +1,13 @@
+name: compound_screenshot
+transforms: []
+composed_transforms:
+  - name: screenshot_resample_reencode
+    steps:
+      - name: resize_down_up
+        scale: 0.82
+      - name: gamma
+        gamma: 1.03
+      - name: sharpen
+        factor: 1.15
+      - name: jpeg
+        quality: 90

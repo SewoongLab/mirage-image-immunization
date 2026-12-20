@@ -1,0 +1,5 @@
+name: shhq
+results_root: results/paper_main_shhq
+mask_root: null
+mask_ext: .png
+trial_name: null

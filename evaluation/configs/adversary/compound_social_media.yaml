@@ -1,0 +1,19 @@
+name: compound_social_media
+transforms: []
+composed_transforms:
+  - name: social_media_platform_processing
+    steps:
+      - name: aspect_crop
+        aspect_ratio: 1.0
+        vertical: top
+        horizontal: center
+      - name: resize_long_side
+        max_side: 1080
+      - name: saturation
+        factor: 1.08
+      - name: contrast
+        factor: 1.05
+      - name: sharpen
+        factor: 1.15
+      - name: webp
+        quality: 82

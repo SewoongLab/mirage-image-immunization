@@ -1,0 +1,5 @@
+name: strong_diffpure_placeholder
+transforms:
+  - name: diffpure
+    enabled: false
+    note: implementation deferred

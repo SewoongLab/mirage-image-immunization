@@ -1,0 +1,31 @@
+name: weak_denoising
+transforms:
+  - name: median_filter
+    size: [3, 5]
+  - name: bilateral_filter
+    diameter: [5, 9]
+    sigma_color: [25, 50]
+    sigma_space: [25, 50]
+  - name: nlmeans
+    h: [5, 10, 15]
+composed_transforms:
+  - name: denoise_jpeg75
+    steps:
+      - name: median_filter
+        size: 3
+      - name: jpeg
+        quality: 75
+  - name: bilateral_jpeg75
+    steps:
+      - name: bilateral_filter
+        diameter: 5
+        sigma_color: 50
+        sigma_space: 50
+      - name: jpeg
+        quality: 75
+  - name: nlmeans_jpeg75
+    steps:
+      - name: nlmeans
+        h: 10
+      - name: jpeg
+        quality: 75

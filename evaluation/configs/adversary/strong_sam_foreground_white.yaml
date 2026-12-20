@@ -1,0 +1,13 @@
+name: strong_sam_foreground_white
+transforms:
+  - name: sam_foreground_white
+    model_type: vit_h
+    checkpoint: null
+    device: cuda
+    prompt:
+      type: center_point
+      x: 0.5
+      y: 0.5
+      label: 1
+    multimask_output: true
+    mask_select: highest_score
